@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trip Banua Kita</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#ffe6f0;color:#333;}
+header{background:linear-gradient(to right,#ffb6c1,#add8e6);height:400px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;color:#fff;}
+header img{position:absolute;width:100%;height:100%;object-fit:cover;top:0;left:0;opacity:0.3;}
+header h1{font-size:48px;z-index:1;}
+header p{font-size:24px;margin-top:10px;z-index:1;}
+nav{background:#fff;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+nav ul{display:flex;justify-content:center;list-style:none;}
+nav li{margin:0 15px;}
+nav a{display:block;padding:15px 0;color:#ff69b4;font-weight:bold;}
+nav a:hover{color:#1e90ff;}
+section{padding:50px 20px;max-width:1200px;margin:0 auto;}
+section h2{text-align:center;margin-bottom:30px;color:#ff69b4;font-size:36px;}
+.trip-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;}
+.trip-card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.1);position:relative;}
+.trip-card img{width:100%;height:200px;object-fit:cover;}
+.trip-card-content{padding:20px;}
+.trip-card-content h3{margin-bottom:10px;color:#1e90ff;}
+.chat-wa{position:absolute;bottom:10px;right:10px;background:#25D366;color:#fff;padding:10px 15px;border-radius:20px;font-size:14px;}
+.trip-info{margin-bottom:5px;font-size:14px;color:#555;}
+footer{background:#1e90ff;color:#fff;text-align:center;padding:30px 20px;}
+footer a{color:#ffb6c1;margin:0 10px;}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Pantai Tropis">
+    <h1>Trip Banua Kita</h1>
+    <p>Jelajahi Dunia, Ciptakan Kenangan</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#unggulan">Trip Unggulan</a></li>
+        <li><a href="#lokal">Trip Lokal</a></li>
+        <li><a href="#tiga-negara">Trip Tiga Negara</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</nav>
+
+<section id="unggulan">
+    <h2>Trip Unggulan</h2>
+    <div class="trip-container">
+        <div class="trip-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Bali Lombok">
+            <div class="trip-card-content">
+                <h3>Trip Bali – Lombok</h3>
+                <p class="trip-info"><strong>Durasi:</strong> 6 Hari 5 Malam</p>
+                <div class="chat-wa">Trip Bali – Lombok</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="lokal">
+    <h2>Trip Lokal</h2>
+    <div class="trip-container">
+        <div class="trip-card">
+            <img src="https://images.unsplash.com/photo-1583481792307-68cb0d1dc9b8" alt="Trip Lokal">
+            <div class="trip-card-content">
+                <h3>Trip Bali – Bandung – Jogja – Bromo</h3>
+                <p class="trip-info"><strong>Durasi:</strong> 3 Hari 2 Malam</p>
+                <div class="chat-wa">Trip Bali – Bandung – Jogja – Bromo</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="tiga-negara">
+    <h2>Trip Tiga Negara</h2>
+    <div class="trip-container">
+        <div class="trip-card">
+            <img src="https://images.unsplash.com/photo-1549887535-08c7e06e32c4" alt="Trip Tiga Negara">
+            <div class="trip-card-content">
+                <h3>Thailand – Singapura – Malaysia</h3>
+                <p class="trip-info"><strong>Durasi:</strong> 6 Hari 5 Malam</p>
+                <div class="chat-wa">Thailand – Singapura – Malaysia</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>WA: <a href="https://wa.me/6285821561181">0858-2156-1181</a></p>
+    <p>Email: <a href="mailto:info@tripbanuakita.com">info@tripbanuakita.com</a></p>
+</section>
+
+<footer>
+    &copy; 2026 Trip Banua Kita | Ikuti kami di 
+    <a href="#">Instagram</a> | 
+    <a href="#">Facebook</a> | 
+    <a href="#">TikTok</a>
+</footer>
+
+</body>
+</html>
